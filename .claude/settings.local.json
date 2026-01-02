@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(if [ -d \"specs\" ])",
+      "Bash(then ls -d specs/*-todo-basic-functionality)",
+      "Bash(else echo \"No specs directory found\")",
+      "Bash(fi)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Number 1 -ShortName \"todo-basic-functionality\" -Json \"Phase I: Todo In-Memory Python Console App - Basic Functionality. Target audience: Spec-Kit Plus evaluation process and future phases \\(reviewers judging adherence to agentic workflow\\). Constraints: Python 3.13+ only, CLI only \\(no GUI/web\\), in-memory storage only \\(no files/databases\\), no manual coding \\(all via Claude Code\\), proper Python package structure under /src, include README.md and CLAUDE.md. Not building: persistent storage, due dates/priorities/categories/tags/subtasks, sorting/filtering/searching, undo/redo, multi-user/auth, advanced CLI libraries, unit tests, error logging to files.\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File:*)",
+      "Bash(ls -1 history/prompts/001-todo-basic-functionality/*.md)",
+      "Bash(if [ -d \"history/prompts\" ])",
+      "Bash(then find history/prompts -name \"*.md\")",
+      "Bash(else echo \"No history found\")",
+      "Bash(if [ -d \"E:\\\\todo-console-app\\\\specs\\\\001-todo-basic-functionality\\\\checklists\" ])",
+      "Bash(then echo \"EXISTS\")",
+      "Bash(else echo \"NOT_FOUND\")",
+      "Bash(git rev-parse:*)",
+      "Bash(python:*)",
+      "Bash(.specify/scripts/bash/create-phr.sh:*)"
+    ]
+  }
+}
